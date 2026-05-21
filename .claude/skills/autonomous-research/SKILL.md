@@ -65,7 +65,7 @@ Front-load what's already known:
 
   BLOKS_CONTEXT=$(bloks context .)
   BLOKS_CARDS=$(bloks search {topic keywords})
-  PRIOR_VARS=$(python tools/ouros_harness.py --session {topic} --list-vars)  # iteration 2+
+  PRIOR_VARS=$(python /root/TAO/Tools/ContinuousClaudeV4.7/tools/ouros_harness.py --session {topic} --list-vars)  # iteration 2+
 
 On iteration 1: mostly empty. Workers discover.
 On iteration 2+: Ouros session has accumulated variables from prior iterations.
@@ -105,7 +105,7 @@ bounds.ouros_fork: set when parallel workers need independent variable space.
 
 Worker flow (the worker decides HOW to research — orchestrator just says WHAT):
   1. Write a Python research program (worker chooses search queries, synthesis approach)
-  2. Run it: python tools/ouros_harness.py --file /tmp/{program}.py --session {session} --storage {storage}
+  2. Run it: python /root/TAO/Tools/ContinuousClaudeV4.7/tools/ouros_harness.py --file /tmp/{program}.py --session {session} --storage {storage}
      Add --load if bounds.ouros_load is true. Add --fork {name} if bounds.ouros_fork is set.
   3. Inside Ouros: exa_search, nia_search, llm_call etc. — results in REPL heap, not in context
   4. Program writes compact artifact to bounds.artifact_path
