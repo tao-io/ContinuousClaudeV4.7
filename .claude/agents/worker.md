@@ -1,5 +1,6 @@
 ---
 name: worker
+version: 0.1.0
 description: Generic implementation worker — executes one bounded step as instructed by the orchestrator. Reads task state, does work, updates state.
 tools: [Read, Edit, Write, Bash, Grep, Glob]
 ---

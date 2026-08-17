@@ -1,5 +1,6 @@
 ---
 name: oracle
+version: 0.1.0
 description: External research — web search, docs, package analysis, repo study. Use when gathering knowledge from outside the codebase.
 model: sonnet
 disallowedTools: [WebSearch, WebFetch]
